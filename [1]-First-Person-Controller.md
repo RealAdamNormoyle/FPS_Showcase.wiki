@@ -1,6 +1,7 @@
 This is a fairly simple character controller, able to work independently to any other system.
 
-`using System.Collections;
+`
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Animations;
@@ -230,4 +231,5 @@ public enum PlayerMovementState
     Crouching,
     Jumping
 }
+
 `
