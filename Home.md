@@ -1,1 +1,1 @@
-Welcome to the FPS_Showcase wiki!
+This is a showcase of various FPS game systems and mechanics.
